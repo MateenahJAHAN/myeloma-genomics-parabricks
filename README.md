@@ -1,9 +1,13 @@
-# GPU acceleration for multiple myeloma genomics
+# GPU-accelerated genomics for multiple myeloma
 
-I worked with a computational scientist on the Multiple Myeloma Analysis Platform (MMAP), a genomics workflow used by the Multiple Myeloma division at the Icahn School of Medicine at Mount Sinai. My contribution to this academic collaboration was using NVIDIA Parabricks and writing custom functions to improve the existing workflow. This is where I learned to work with GPU-accelerated sequencing pipelines.
+I worked with a computational scientist on the Multiple Myeloma Analysis Platform (MMAP), a sequencing workflow used by the Multiple Myeloma division at the Icahn School of Medicine at Mount Sinai. The team’s Nextflow workflow brings together RNA sequencing and whole-exome sequencing. My academic collaboration focused on three parts of that workflow.
 
-The team used Nextflow DSL2 to connect RNA sequencing, whole-exome sequencing, and multi-omics integration. In the exome workflow, reads are aligned to a reference before downstream variant analysis. GPU acceleration at this stage is one part of the path from sequencing reads to a report a researcher can review.
+| Component | My contribution |
+| --- | --- |
+| GPU processing | I helped integrate NVIDIA Parabricks and tune its deployment on H100 GPUs for sequencing analysis. |
+| Cancer variant annotation | I helped integrate CIViC evidence into the annotation workflow so researchers could look up what had been reported about a variant. |
+| Report generation | I helped write custom functions that took the final TSV and CSV outputs and assembled them into a research report. |
 
-[Interactive workflow architecture](https://pan-theory-37309626.figma.site/) · [NVIDIA Parabricks documentation](https://docs.nvidia.com/clara/parabricks/latest/index.html)
+The public architecture shows where these components fit among 57 processes. Its runtime comparison covers the entire workflow.
 
-This repository documents my contribution. The architecture describes performance for the complete platform. I do not have a separate timing measurement for my changes.
+[Explore the workflow](https://pan-theory-37309626.figma.site/) · [NVIDIA Parabricks](https://docs.nvidia.com/clara/parabricks/about-parabricks) · [CIViC evidence model](https://docs.civicdb.org/en/latest/)
