@@ -1,6 +1,6 @@
 # GPU-accelerated genomics for multiple myeloma
 
-I worked with a computational scientist on the Multiple Myeloma Analysis Platform (MMAP), a sequencing workflow used by the Multiple Myeloma division at the Icahn School of Medicine at Mount Sinai. The team’s Nextflow workflow brings together RNA sequencing and whole-exome sequencing. My academic collaboration focused on three parts of that workflow.
+I collaborated with [Ali Quidwai](https://laganalab.org/people/) and other computational scientists at the Icahn School of Medicine at Mount Sinai on the Multiple Myeloma Analysis Platform (MMAP), a sequencing workflow for the multiple myeloma team at the [Mount Sinai Tisch Cancer Center](https://icahn.mssm.edu/research/tisch). The team’s Nextflow workflow brings together RNA sequencing and whole-exome sequencing. My academic collaboration focused on three parts of that workflow.
 
 | Component | My contribution |
 | --- | --- |
